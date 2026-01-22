@@ -54,11 +54,8 @@ body {
   }
 }
 
-/* Map CSS variables to Tailwind classes */
+/* Tailwind base layer utilities */
 @layer base {
-  * {
-    @apply border-border;
-  }
   body {
     @apply font-sans;
   }
