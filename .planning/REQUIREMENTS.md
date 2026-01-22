@@ -140,13 +140,75 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TBD | TBD | Pending |
+| AUTH-01 | Phase 7 | Pending |
+| AUTH-02 | Phase 7 | Pending |
+| AUTH-03 | Phase 7 | Pending |
+| AUTH-04 | Phase 6 | Pending |
+| CORE-01 | Phase 4 | Pending |
+| CORE-02 | Phase 4 | Pending |
+| CORE-03 | Phase 4 | Pending |
+| CORE-04 | Phase 4 | Pending |
+| CORE-05 | Phase 4 | Pending |
+| CORE-06 | Phase 3 | Pending |
+| CORE-07 | Phase 3 | Pending |
+| CORE-08 | Phase 3 | Pending |
+| CORE-09 | Phase 3 | Pending |
+| CORE-10 | Phase 3 | Pending |
+| CORE-11 | Phase 3 | Pending |
+| CORE-12 | Phase 3 | Pending |
+| CORE-13 | Phase 3 | Pending |
+| CMS-01 | Phase 2 | Pending |
+| CMS-02 | Phase 2 | Pending |
+| CMS-03 | Phase 2 | Pending |
+| CMS-04 | Phase 2 | Pending |
+| CMS-05 | Phase 2 | Pending |
+| CMS-06 | Phase 2 | Pending |
+| CMS-07 | Phase 2 | Pending |
+| PLAY-01 | Phase 5 | Pending |
+| PLAY-02 | Phase 5 | Pending |
+| PLAY-03 | Phase 5 | Pending |
+| PLAY-04 | Phase 5 | Pending |
+| PLAY-05 | Phase 5 | Pending |
+| PLAY-06 | Phase 5 | Pending |
+| PLAY-07 | Phase 5 | Pending |
+| PLAY-08 | Phase 5 | Pending |
+| PLAY-09 | Phase 5 | Pending |
+| PLAY-10 | Phase 5 | Pending |
+| PLAY-11 | Phase 5 | Pending |
+| PLAY-12 | Phase 5 | Pending |
+| PLAY-13 | Phase 5 | Pending |
+| PLAY-14 | Phase 5 | Pending |
+| N8N-01 | Phase 6 | Pending |
+| N8N-02 | Phase 6 | Pending |
+| N8N-03 | Phase 6 | Pending |
+| N8N-04 | Phase 6 | Pending |
+| N8N-05 | Phase 6 | Pending |
+| N8N-06 | Phase 6 | Pending |
+| N8N-07 | Phase 6 | Pending |
+| N8N-08 | Phase 6 | Pending |
+| N8N-09 | Phase 6 | Pending |
+| N8N-10 | Phase 6 | Pending |
+| DESIGN-01 | Phase 1 | Pending |
+| DESIGN-02 | Phase 1 | Pending |
+| DESIGN-03 | Phase 1 | Pending |
+| DESIGN-04 | Phase 1 | Pending |
+| DESIGN-05 | Phase 1 | Pending |
+| DESIGN-06 | Phase 1 | Pending |
+| DESIGN-07 | Phase 1 | Pending |
+| DESIGN-08 | Phase 3 | Pending |
+| DESIGN-09 | Phase 1 | Pending |
+| DESIGN-10 | Phase 1 | Pending |
+| DEPLOY-01 | Phase 1 | Pending |
+| DEPLOY-02 | Phase 1 | Pending |
+| DEPLOY-03 | Phase 7 | Pending |
+| DEPLOY-04 | Phase 7 | Pending |
+| DEPLOY-05 | Phase 7 | Pending |
 
 **Coverage:**
 - v1 requirements: 54 total
-- Mapped to phases: 0
-- Unmapped: 54 ⚠️
+- Mapped to phases: 54
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-01-21*
-*Last updated: 2026-01-21 after initial definition*
+*Last updated: 2026-01-22 after roadmap creation*
