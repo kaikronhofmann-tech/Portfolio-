@@ -30,12 +30,16 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Developer can run Next.js 15 app locally with TypeScript and Tailwind CSS configured
   2. Glassmorphism design system renders with dark mode palette, backdrop-blur effects, and cyan accents on both mobile and desktop
   3. Every git push automatically deploys to Vercel preview URL with performance metrics visible
-  4. Performance budget is enforced (LCP < 2.5s, FID < 100ms, CLS < 0.1) via automated checks
+  4. Performance budget is enforced (LCP < 2.5s, INP < 100ms, CLS < 0.1) via automated checks
   5. Base layout structure (header, footer, navigation) displays with responsive breakpoints and smooth hover effects
-**Plans**: TBD
+**Plans**: 5 plans in 3 waves
 
 Plans:
-- TBD (plans created during `/gsd:plan-phase 1`)
+- [ ] 01-01-PLAN.md — Initialize Next.js 15 project with TypeScript, Tailwind CSS 4, and essential utilities
+- [ ] 01-02-PLAN.md — Implement glassmorphism design system with dark mode palette and reusable components
+- [ ] 01-03-PLAN.md — Connect to Vercel for automated deployments and preview URLs
+- [ ] 01-04-PLAN.md — Build responsive layout structure with Header, Footer, and placeholder homepage
+- [ ] 01-05-PLAN.md — Implement Lighthouse CI and Speed Insights for performance monitoring
 
 ### Phase 2: Sanity CMS Integration
 **Goal**: Integrate Sanity.io headless CMS with production-ready schemas and optimized data fetching using ISR
@@ -134,7 +138,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Performance Infrastructure | 0/TBD | Not started | - |
+| 1. Foundation & Performance Infrastructure | 0/5 | Ready to execute | - |
 | 2. Sanity CMS Integration | 0/TBD | Not started | - |
 | 3. Core Portfolio Pages | 0/TBD | Not started | - |
 | 4. Dino Game & Interactive Hero | 0/TBD | Not started | - |
