@@ -1,14 +1,22 @@
+import { GlassCard } from '@/components/ui/GlassCard'
+import { Button } from '@/components/ui/Button'
+
 export default function Home() {
   return (
     <main className="min-h-screen flex items-center justify-center p-8">
-      <div className="glass p-8 max-w-2xl">
+      <GlassCard hover className="max-w-2xl">
         <h1 className="text-4xl font-bold mb-4 text-primary">
-          Welcome to Next.js 15
+          Glassmorphism Design System
         </h1>
-        <p className="text-foreground-muted">
+        <p className="text-foreground-muted mb-6">
           TypeScript, Tailwind CSS 4, and glassmorphism design system are configured and ready.
         </p>
-      </div>
+        <div className="flex gap-4">
+          <Button variant="primary">Primary Button</Button>
+          <Button variant="secondary">Secondary Button</Button>
+          <Button variant="ghost">Ghost Button</Button>
+        </div>
+      </GlassCard>
     </main>
   )
 }
