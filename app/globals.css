@@ -27,6 +27,7 @@ body {
   background-image:
     radial-gradient(ellipse at 20% 30%, rgba(0, 217, 255, 0.15) 0%, transparent 50%),
     radial-gradient(ellipse at 80% 70%, rgba(138, 43, 226, 0.1) 0%, transparent 50%);
+  background-attachment: fixed;
 }
 
 /* Glassmorphism utility class */
@@ -50,5 +51,15 @@ body {
 @media (max-width: 768px) {
   :root {
     --glass-blur: 4px;
+  }
+}
+
+/* Map CSS variables to Tailwind classes */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans;
   }
 }
