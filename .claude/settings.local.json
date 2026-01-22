@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"%USERPROFILE%\\\\.claude\")",
+      "Bash(findstr:*)",
+      "Bash(xcopy:*)",
+      "Bash(powershell -Command \"Copy-Item -Path ''C:\\\\Users\\\\KaiKr\\\\n8n-skills\\\\skills\\\\*'' -Destination ''C:\\\\Users\\\\KaiKr\\\\.claude\\\\skills\\\\'' -Recurse -Force\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\KaiKr\\\\.claude\\\\skills\\\\''\")",
+      "Bash(powershell -Command \"Test-Path ''C:\\\\Users\\\\KaiKr\\\\.claude\\\\settings.json''\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\KaiKr\\\\.claude\\\\skills\\\\'' | ForEach-Object { $_Name }\")",
+      "Bash(dir \"C:\\\\Users\\\\KaiKr\\\\.claude\\\\skills\")",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"$response = Invoke-RestMethod -Uri ''http://localhost:5678/api/v1/workflows'' -Headers @{''X-N8N-API-KEY''=''eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDViNDNjMC03N2ZmLTRiYTktYTQ1My04YjNjOTcwNmQ3NDkiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzY4OTI4ODI2fQ.WjRgLNh6VJwAZE2vGo7QLUTHIbImUdC7n8ZGS8LlJwc''}; $response.data | Select-Object id, active, name | Format-Table -AutoSize\")",
+      "Bash(powershell -Command \"\\(Invoke-RestMethod -Uri ''http://localhost:5678/api/v1/workflows'' -Headers @{''X-N8N-API-KEY''=''eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDViNDNjMC03N2ZmLTRiYTktYTQ1My04YjNjOTcwNmQ3NDkiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzY4OTI4ODI2fQ.WjRgLNh6VJwAZE2vGo7QLUTHIbImUdC7n8ZGS8LlJwc''}\\).data | Select-Object id, active, name | Format-Table -AutoSize\")",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx n8n-mcp:*)",
+      "Bash(dir /b \"C:\\\\Users\\\\KaiKr\\\\.claude\")",
+      "Bash(if exist \"C:\\\\Users\\\\KaiKr\\\\AppData\\\\Roaming\\\\Claude\\\\settings.json\" type \"C:\\\\Users\\\\KaiKr\\\\AppData\\\\Roaming\\\\Claude\\\\settings.json\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebSearch",
+      "WebFetch(domain:www.yogijs.tech)",
+      "WebFetch(domain:docs.n8n.io)",
+      "Bash(npm view:*)",
+      "Bash(wc:*)",
+      "Bash(git check-ignore:*)"
+    ]
+  }
+}
