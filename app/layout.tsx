@@ -1,5 +1,7 @@
 import { Inter } from 'next/font/google'
 import { SpeedInsights } from '@vercel/speed-insights/next'
+import { Header } from '@/components/layout/Header'
+import { Footer } from '@/components/layout/Footer'
 import './globals.css'
 
 const inter = Inter({
@@ -21,7 +23,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} dark`}>
       <body className="bg-background text-foreground antialiased">
-        {children}
+        <Header />
+        <main className="min-h-screen pt-20">{children}</main>
+        <Footer />
         <SpeedInsights />
       </body>
     </html>
