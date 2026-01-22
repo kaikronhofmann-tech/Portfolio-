@@ -1,5 +1,5 @@
-import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 
 const inter = Inter({
@@ -8,7 +8,7 @@ const inter = Inter({
   variable: '--font-inter',
 })
 
-export const metadata: Metadata = {
+export const metadata = {
   title: 'Developer Portfolio',
   description: 'Hardware + Software + AI Integration',
 }
@@ -22,6 +22,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} dark`}>
       <body className="bg-background text-foreground antialiased">
         {children}
+        <SpeedInsights />
       </body>
     </html>
   )
