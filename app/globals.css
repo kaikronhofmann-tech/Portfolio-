@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark mode palette (DESIGN-01) */
+  --background: #0a0a0a;
+  --surface: rgba(20, 20, 20, 0.6);
+  --surface-elevated: rgba(30, 30, 30, 0.8);
+  --primary: #00d9ff;
+  --primary-hover: #00b8d9;
+  --foreground: #ffffff;
+  --foreground-muted: rgba(255, 255, 255, 0.7);
+
+  /* Glassmorphism effects (DESIGN-02, DESIGN-03) */
+  --glass-blur: 8px;
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+  /* Animation timing (DESIGN-09) */
+  --transition-fast: 0.2s ease-out;
+  --transition-normal: 0.3s ease-out;
+  --transition-slow: 0.5s ease-out;
+}
+
+/* Ambient gradient for dark glassmorphism background */
+body {
+  background: var(--background);
+  background-image:
+    radial-gradient(ellipse at 20% 30%, rgba(0, 217, 255, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(138, 43, 226, 0.1) 0%, transparent 50%);
+}
+
+/* Glassmorphism utility class */
+.glass {
+  background: var(--surface);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: var(--glass-shadow);
+}
+
+/* Fallback for browsers without backdrop-filter */
+@supports not (backdrop-filter: blur(8px)) {
+  .glass {
+    background: rgba(20, 20, 20, 0.95);
+  }
+}
+
+/* Mobile optimization - reduce blur for performance */
+@media (max-width: 768px) {
+  :root {
+    --glass-blur: 4px;
+  }
+}
